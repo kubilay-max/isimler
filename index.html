@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bebek İsimleri – Privacy Policy</title>
+<meta name="description" content="Privacy policy and support for the Bebek İsimleri app.">
+<style>
+:root{--arka:#F6F3EA;--kart:#FFFFFF;--yazi:#16231C;--soluk:#5B6B62;--vurgu:#1F7A55;--altin:#B8902F;--cizgi:#E3DDCC}
+@media (prefers-color-scheme:dark){:root{--arka:#0C1A13;--kart:#13261C;--yazi:#EDEBE3;--soluk:#A3B3A9;--vurgu:#3DAA78;--altin:#E3B25C;--cizgi:#23392D}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--arka);color:var(--yazi);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Noto Sans Ethiopic",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 64px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.marka{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.marka svg{flex:none}
+select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--cizgi);background:var(--kart);color:var(--yazi);max-width:100%}
+h1{font-size:28px;line-height:1.25;margin:20px 0 4px}
+.tarih{color:var(--soluk);font-size:14px;margin:0 0 20px}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:16px;padding:18px 20px;margin:14px 0}
+h2{font-size:18px;margin:0 0 8px;color:var(--vurgu)}
+p{margin:0 0 10px;overflow-wrap:anywhere}
+p:last-child{margin-bottom:0}
+a{color:var(--vurgu)}
+.destek{border-color:var(--altin)}
+.destek h2{color:var(--altin)}
+html,body{overflow-x:hidden}
+.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{color:var(--soluk);font-size:13px;text-align:center;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="marka">
+    <span style="font-size:30px;line-height:1;color:var(--vurgu);font-family:serif">اسم</span>
+    <span>Bebek İsimleri</span>
+  </div>
+  <label><span id="dilEtiket" class="gizli">Language</span>
+    <select id="dil" aria-labelledby="dilEtiket"></select>
+  </label>
+</header>
+<div id="icerik"></div>
+<footer>© 2026 Bebek İsimleri · <a href="mailto:miswakapp@gmail.com">miswakapp@gmail.com</a></footer>
+</main>
+<script>
+const VERI = {"tr":{"langName":"Türkçe","title":"Bebek İsimleri – Gizlilik Politikası","updated":"Son güncelleme: 26 Kasım 2026","intro":"Bebek İsimleri (“uygulama”), bebeğiniz için Müslüman isimleri ve anlamlarını keşfetmenize yardımcı olur. Bu politika, uygulamanın hangi bilgileri kullandığını, bu bilgilerin nereye gittiğini ve sahip olduğunuz seçenekleri açıklar. Kısacası: listeniz ve aile bilgileriniz yalnızca telefonunuzda kalır, hesap açmanız gerekmez ve kişisel verilerinizi satmayız.","sections":[{"h":"1. Telefonunuzda saklanan bilgiler","p":["Beğendiğiniz isimler (Listem), girdiğiniz soyad, kardeş isimleri, tahmini doğum tarihi, başlangıç testi cevaplarınız, aile profiliniz (seçtiğiniz gelenekler ve ülke) ve ayarlarınız yalnızca telefonunuzda saklanır. Bu bilgiler sunucularımıza gönderilmez. Uygulamayı sildiğinizde bunlar da silinir.","İsim Asistanı’na yazdıklarınız telefonunuzda işlenir ve hiçbir yere gönderilmez. Asistan bir yapay zekâ sunucusuna bağlanmaz. Kullanım istatistiklerine izin verdiyseniz yalnızca isteğin hangi türde olduğu sayılır (örneğin “kardeş ismi var: evet”); yazdığınız cümle gönderilmez."]},{"h":"2. Eşle eşleşme (isteğe bağlı)","p":["Eşinizi davet ettiğinizde veya bir davet koduna katıldığınızda, ikinizin de beğendiği isimleri bulabilmek için uygulama Google Firebase (Cloud Firestore) üzerinde Avrupa’daki sunucularda bir kayıt oluşturur. Bu kayıtta yalnızca rastgele üretilmiş bir davet kodu, rastgele üretilmiş bir cihaz kimliği, beğendiğiniz isimlerin kimlikleri (örneğin “zeynep”) ve bildirimlere izin verdiyseniz, eşleşme olduğunda uygulama kapalıyken de haber verebilmek için Expo bildirim jetonunuz ile uygulama diliniz bulunur. Eşleşme bildirimi Expo’nun bildirim servisi (Expo, 650 Industries) üzerinden iletilir. Adınız, soyadınız, e-postanız, telefon numaranız veya konumunuz gönderilmez.","Bu özelliği kullanmazsanız hiçbir şey gönderilmez. “Bağlantıyı kes” ile eşleşmeyi istediğiniz zaman sonlandırabilirsiniz. Kaydın sunucudan tamamen silinmesini isterseniz davet kodunuzla birlikte aşağıdaki adrese yazmanız yeterlidir."]},{"h":"2a. İsim ekleme talepleri (isteğe bağlı)","p":["Listemizde olmayan bir ismin eklenmesini istediğinizde, yazdığınız isim, isteğe bağlı olarak eklediğiniz not, aile profilinizdeki gelenekler, ülke kodu ve uygulama dili Google Firebase (Cloud Firestore) üzerinde Avrupa’daki sunuculara gönderilir. Bu kayıtta sizi tanımlayan bir bilgi (ad, e-posta, cihaz kimliği, konum) bulunmaz. Talepleri yalnızca biz okuyabiliriz; ismi kaynaktan doğruladıktan sonra listeye eklemek için kullanırız. Not alanına kişisel bilgi yazmamanızı rica ederiz."]},{"h":"3. Bildirimler","p":["İzin verirseniz uygulama, doğum tarihinize kadar her gün bir isim önerisi bildirimi gösterir. Bu bildirimler telefonunuzda planlanır; bunun için sunucuya bilgi gönderilmez. Bildirimleri Ayarlar’dan veya telefonunuzun ayarlarından kapatabilirsiniz."]},{"h":"4. Anonim kullanım istatistikleri","p":["Hangi özelliklerin kullanıldığını anlamak ve uygulamayı geliştirmek için uygulama, anonim kullanım olaylarını (örneğin hangi ekranın açıldığı, bir ismin listeye eklenmesi, uygulama sürümü ve cihaz türü) Avrupa Birliği’ndeki sunucularda barındırılan PostHog’a gönderir. Soyadınız, kardeş isimleri, doğum tarihiniz ve eşleşme kodunuz bu olaylara hiçbir zaman eklenmez. Her internet bağlantısında olduğu gibi, IP adresiniz bu hizmet tarafından örneğin ülkenizi tahmin etmek amacıyla işlenebilir.","Bu özelliği istediğiniz zaman Ayarlar → “Anonim kullanım istatistikleri” bölümünden kapatabilirsiniz."]},{"h":"5. Reklamlar","p":["Uygulamanın ücretsiz sürümü, Google AdMob tarafından sağlanan reklamlar gösterir. Bazı özellikler, isteğe bağlı olarak bir reklam izleyerek açılabilir. Google, reklamları göstermek ve ölçmek, ayrıca izninizle kişiselleştirmek için cihazınızın reklam tanımlayıcısını ve benzeri bilgileri kullanabilir.","iPhone’da kişiselleştirilmiş reklamlar yalnızca uygulama sorduğunda izlemeye izin vermeniz hâlinde kullanılır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’de bir onay penceresi, verilerinizin reklamlar için nasıl kullanılacağını seçmenize olanak tanır. Reklam tanımlayıcınızı telefonunuzun ayarlarından sıfırlayabilir veya sınırlandırabilirsiniz.","Reklamlar genel kitleye uygun olacak şekilde filtrelenir. Daha fazla bilgi: https://policies.google.com/technologies/ads","Pro sürüm tüm reklamları kaldırır."]},{"h":"6. Satın alımlar","p":["Pro sürüm App Store veya Google Play üzerinden satılır. Ödemeler tamamen Apple veya Google tarafından gerçekleştirilir; kart veya ödeme bilgilerinizi hiçbir zaman görmeyiz.","Satın alımlarınızı doğrulamak ve geri yüklemek için uygulama RevenueCat’i kullanır; RevenueCat anonim bir uygulama kullanıcı kimliği ve mağaza satın alım makbuzlarınızı alır. Adınızı veya ödeme bilgilerinizi almaz."]},{"h":"7. Kullanmadığımız izinler","p":["Uygulama konumunuza, kameranıza, mikrofonunuza, kişilerinize veya fotoğraflarınıza erişmez. Paylaşım kartı, yalnızca siz “Paylaş” dediğinizde telefonunuzun paylaşım menüsüyle paylaşılır."]},{"h":"8. İsim anlamları hakkında","p":["İsim anlamları kaynaklardan (E. W. Lane, Arapça-İngilizce Sözlük; Kur’an metni: Tanzil.net) okunup kendi cümlelerimizle yazılır ve bilgi amaçlıdır. Uygulama hiçbir isim hakkında dinî hüküm vermez."]},{"h":"9. Çocuklar","p":["Uygulama, bebeğine isim arayan yetişkinlere yöneliktir ve 13 yaşın altındaki çocuklara yönelik değildir. Çocuklardan bilerek kişisel bilgi toplamayız."]},{"h":"10. Seçenekleriniz ve haklarınız","p":["Kullanım istatistiklerini ve bildirimleri uygulama içinden kapatabilir, reklam onayınızı veya izleme tercihinizi değiştirebilir, eşleşmeyi sonlandırabilir ve uygulamayı silerek telefonunuzda saklanan tüm verileri silebilirsiniz.","Yaşadığınız yere bağlı olarak (örneğin GDPR, UK GDPR, Türkiye’deki KVKK veya Kaliforniya’daki CCPA kapsamında) kişisel verilere erişme, bunları düzeltme veya silme ve işlenmelerine itiraz etme hakkına sahip olabilirsiniz. Sizi tanımlayan verileri tutmadığımız için taleplerin çoğu yukarıdaki seçeneklerle karşılanır; ayrıca aşağıdaki adresten bize ulaşabilirsiniz."]},{"h":"11. Bu politikadaki değişiklikler","p":["Uygulamada değişiklik olduğunda bu politikayı güncelleyebiliriz. En üstteki tarih, en güncel sürümü gösterir."]},{"h":"12. İletişim ve destek","p":["Bu politikayla ilgili sorularınız, uygulamayla ilgili yardım veya bir satın alımla ilgili sorunlar için bize miswakapp@gmail.com adresinden yazabilirsiniz."]}],"langLabel":"Dil","supportTitle":"Destek","supportText":"Bebek İsimleri veya bir satın alım konusunda yardıma mı ihtiyacınız var? Bize miswakapp@gmail.com adresinden e-posta gönderin; genellikle birkaç gün içinde yanıt veririz."},"en":{"langName":"English","title":"Bebek İsimleri – Privacy Policy","updated":"Last updated: 26 November 2026","intro":"Bebek İsimleri (“the app”) helps you discover Muslim names and their meanings for your baby. This policy explains what information the app uses, where it goes and the choices you have. In short: your list and family details stay on your phone, you don’t need an account, and we do not sell your personal data.","sections":[{"h":"1. Information stored on your phone","p":["The names you like (My list), the surname, siblings’ names and due date you enter, your quiz answers, your family profile (chosen traditions and country) and your settings are stored only on your phone. They are not sent to our servers and are deleted when you delete the app.","What you type into the Name Assistant is processed on your phone and is not sent anywhere. The assistant does not connect to an AI server. If you allow usage statistics, only the type of request is counted (for example “siblings mentioned: yes”); your sentence is never sent."]},{"h":"2. Matching with your partner (optional)","p":["When you invite your partner or join with an invite code, the app creates a record on Google Firebase (Cloud Firestore) servers in Europe so it can find the names you both like. This record contains only a randomly generated invite code, a randomly generated device ID, the IDs of the names you liked (for example “zaynab”) and, if you allowed notifications, your Expo push token and app language so that your partner’s phone can notify you of a match even when the app is closed. Match notifications are delivered through Expo’s push service (Expo, 650 Industries). Your name, surname, email, phone number or location are not sent.","If you don’t use this feature, nothing is sent. You can end matching at any time with “Disconnect”. To have the record deleted from the server completely, simply write to the address below with your invite code."]},{"h":"2a. Name requests (optional)","p":["When you ask us to add a name that isn’t in our list, the name you type, the optional note you add, the traditions in your family profile, your country code and the app language are sent to Google Firebase (Cloud Firestore) servers in Europe. This record contains nothing that identifies you (no name, email, device ID or location). Only we can read the requests; we use them to add the name to the list after checking it in our sources. Please don’t write personal information in the note."]},{"h":"3. Notifications","p":["If you allow it, the app shows a daily name suggestion until your due date. These notifications are scheduled on your phone; no information is sent to a server for them. You can turn them off in Settings or in your phone’s settings."]},{"h":"4. Anonymous usage statistics","p":["To understand which features are used and to improve the app, it sends anonymous usage events (for example which screen was opened, a name being added to the list, the app version and device type) to PostHog, hosted on servers in the European Union. Your surname, siblings’ names, due date and matching code are never included. As with any internet connection, your IP address may be processed by this service, for example to estimate your country.","You can turn this off at any time in Settings → “Anonymous usage statistics”."]},{"h":"5. Advertising","p":["The free version of the app shows ads provided by Google AdMob. Some features can optionally be unlocked by watching an ad. Google may use your device’s advertising identifier and similar information to show and measure ads and, with your permission, to personalise them.","On iPhone, personalised ads are used only if you allow tracking when the app asks. In the European Economic Area, the United Kingdom and Switzerland, a consent form lets you choose how your data is used for ads. You can reset or limit your advertising identifier in your phone’s settings.","Ads are filtered to be suitable for a general audience. More information: https://policies.google.com/technologies/ads","Pro removes all ads."]},{"h":"6. Purchases","p":["Pro is sold through the App Store or Google Play. Payments are handled entirely by Apple or Google; we never see your card or payment details.","To verify and restore your purchases, the app uses RevenueCat, which receives an anonymous app user ID and your store purchase receipts. It does not receive your name or payment details."]},{"h":"7. Permissions we don’t use","p":["The app does not access your location, camera, microphone, contacts or photos. A share card is shared through your phone’s share menu only when you tap “Share”."]},{"h":"8. About name meanings","p":["Name meanings are read from sources (E. W. Lane, An Arabic-English Lexicon; Qur’an text: Tanzil.net), written in our own words and provided for information. The app does not issue religious rulings about any name."]},{"h":"9. Children","p":["The app is intended for adults looking for a name for their baby and is not directed at children under 13. We do not knowingly collect personal information from children."]},{"h":"10. Your choices and rights","p":["You can turn off usage statistics and notifications in the app, change your ad consent or tracking choice, end matching, and delete all data stored on your phone by deleting the app.","Depending on where you live (for example under the GDPR, UK GDPR, Türkiye’s KVKK or California’s CCPA) you may have the right to access, correct or delete personal data and to object to its processing. Because we don’t hold data that identifies you, most requests are covered by the options above; you can also contact us at the address below."]},{"h":"11. Changes to this policy","p":["We may update this policy when the app changes. The date at the top shows the latest version."]},{"h":"12. Contact and support","p":["For questions about this policy, help with the app or problems with a purchase, write to us at miswakapp@gmail.com."]}],"langLabel":"Language","supportTitle":"Support","supportText":"Need help with Bebek İsimleri or a purchase? Email us at miswakapp@gmail.com; we usually reply within a few days."}};
+const SIRA = ["en", "tr", "ar", "id", "ms", "bn", "ur", "hi", "fa", "ps", "uz", "kk", "az", "ky", "tk", "tg", "ha", "sw", "so", "am", "yo", "sq", "bs", "fr", "de", "es", "pt", "nl", "it", "ru", "ku", "ckb", "ml", "ta", "th", "ja", "ko"];
+const RTL = new Set(["ar", "ckb", "fa", "ps", "ur"]);
+const kac = (s) => s.replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function bagla(s) {
+  return kac(s)
+    .replace(/https?:\/\/[^\s<)]+[^\s<).,;:!?»”"]/g, (u) => `<a href="${u}" rel="noopener">${u}</a>`)
+    .replace(/miswakapp@gmail\.com/g, '<a href="mailto:miswakapp@gmail.com">miswakapp@gmail.com</a>');
+}
+function goster(kod) {
+  const d = VERI[kod] || VERI.en;
+  document.documentElement.lang = kod;
+  document.documentElement.dir = RTL.has(kod) ? 'rtl' : 'ltr';
+  document.title = d.title;
+  document.getElementById('dilEtiket').textContent = d.langLabel;
+  let h = `<h1>${kac(d.title)}</h1><p class="tarih">${kac(d.updated)}</p><div class="kart"><p>${bagla(d.intro)}</p></div>`;
+  for (const s of d.sections) h += `<section class="kart"><h2>${kac(s.h)}</h2>${s.p.map((p) => `<p>${bagla(p)}</p>`).join('')}</section>`;
+  h += `<section class="kart destek" id="support"><h2>${kac(d.supportTitle)}</h2><p>${bagla(d.supportText)}</p></section>`;
+  document.getElementById('icerik').innerHTML = h;
+  document.getElementById('dil').value = kod;
+  try { localStorage.setItem('isimler.dil', kod); } catch (e) {}
+}
+const sec = document.getElementById('dil');
+for (const kod of SIRA) if (VERI[kod]) sec.add(new Option(VERI[kod].langName, kod));
+sec.addEventListener('change', () => {
+  goster(sec.value);
+  const u = new URL(location.href); u.searchParams.set('lang', sec.value); history.replaceState(null, '', u);
+});
+function baslangic() {
+  const q = new URLSearchParams(location.search).get('lang');
+  if (q && VERI[q]) return q;
+  try { const k = localStorage.getItem('isimler.dil'); if (k && VERI[k]) return k; } catch (e) {}
+  for (const l of navigator.languages || [navigator.language || 'en']) {
+    const t = l.toLowerCase();
+    if (t.startsWith('ckb') || t === 'ku-iq' || t === 'ku-arab') { if (VERI.ckb) return 'ckb'; }
+    const k = t.split('-')[0];
+    if (k === 'kmr' && VERI.ku) return 'ku';
+    if (k === 'nb' || k === 'no') continue;
+    if (VERI[k]) return k;
+  }
+  return 'en';
+}
+goster(baslangic());
+</script>
+</body>
+</html>
